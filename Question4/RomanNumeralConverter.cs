@@ -1,3 +1,6 @@
+// This implementation follows the standard Roman numeral notation
+// and supports numbers from 1 to 3999.
+
 using System.Text;
 
 namespace Question4;
